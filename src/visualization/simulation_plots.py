@@ -1,0 +1,1 @@
+"""Simulation plotting module placeholder."""

@@ -1,0 +1,5 @@
+category,model,value
+best_accuracy,catboost_v2,0.6071577774683192
+best_macro_f1,lightgbm_v2,0.4710715270668035
+best_draw_recall,lightgbm_v2,0.0617737003058104
+best_log_loss,catboost_v2,0.863640299564515

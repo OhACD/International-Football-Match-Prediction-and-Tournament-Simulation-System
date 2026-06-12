@@ -1,0 +1,1 @@
+"""Tournament simulator module placeholder."""

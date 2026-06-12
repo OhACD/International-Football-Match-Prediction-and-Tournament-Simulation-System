@@ -1,0 +1,9 @@
+[project]
+name = "worldcup-match-intelligence"
+version = "0.1.0"
+description = "World Cup match prediction and simulation system"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

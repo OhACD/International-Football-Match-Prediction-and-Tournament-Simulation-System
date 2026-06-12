@@ -1,0 +1,61 @@
+{
+  "prediction_files": [
+    "catboost_v2.csv",
+    "lightgbm_v2.csv",
+    "logistic_v2.csv",
+    "xgboost_v2.csv"
+  ],
+  "leaderboard_source": "/Users/mac/Documents/Development/ML/WorldCup-Match-Intelligence-System/data/processed/milestone5/leaderboard.csv",
+  "context_source": "/Users/mac/Documents/Development/ML/WorldCup-Match-Intelligence-System/data/processed/features_v2.parquet",
+  "all_models_match_leaderboard": true,
+  "models": [
+    {
+      "model": "catboost_v2",
+      "audited_accuracy": 0.6071577774683192,
+      "audited_macro_f1": 0.4527033679409123,
+      "audited_log_loss": 0.863640299564515,
+      "audited_draw_recall": 0.01651376146788991,
+      "delta_accuracy": 0.0,
+      "delta_macro_f1": 0.0,
+      "delta_log_loss": 0.0,
+      "delta_draw_recall": 1.0408340855860843e-17,
+      "matches_leaderboard": true
+    },
+    {
+      "model": "logistic_v2",
+      "audited_accuracy": 0.6035371118228658,
+      "audited_macro_f1": 0.4470132971821694,
+      "audited_log_loss": 0.8647522391719185,
+      "audited_draw_recall": 0.01345565749235474,
+      "delta_accuracy": 0.0,
+      "delta_macro_f1": 0.0,
+      "delta_log_loss": 0.0,
+      "delta_draw_recall": 3.9898639947466563e-17,
+      "matches_leaderboard": true
+    },
+    {
+      "model": "xgboost_v2",
+      "audited_accuracy": 0.6020052917420972,
+      "audited_macro_f1": 0.46117795405217227,
+      "audited_log_loss": 0.868979904962298,
+      "audited_draw_recall": 0.03547400611620795,
+      "delta_accuracy": 0.0,
+      "delta_macro_f1": 5.551115123125783e-17,
+      "delta_log_loss": 3.368925727276206e-08,
+      "delta_draw_recall": 4.85722573273506e-17,
+      "matches_leaderboard": true
+    },
+    {
+      "model": "lightgbm_v2",
+      "audited_accuracy": 0.5988023952095808,
+      "audited_macro_f1": 0.4710715270668035,
+      "audited_log_loss": 0.8776950468423816,
+      "audited_draw_recall": 0.0617737003058104,
+      "delta_accuracy": 0.0,
+      "delta_macro_f1": 0.0,
+      "delta_log_loss": 0.0,
+      "delta_draw_recall": 0.0,
+      "matches_leaderboard": true
+    }
+  ]
+}
